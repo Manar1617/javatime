@@ -1,0 +1,23 @@
+ initComponents();
+        
+        
+        
+        
+        Timer Flashtimer = new Timer (500,new ActionListener() { //// Creates a timer that runs every 500 milliseconds
+boolean visible=true; // // Used to control visibility
+@Override
+public void actionPerformed(ActionEvent e){
+ss.setVisible(visible);
+visible=!visible; // // Switches between true and false
+}
+});
+Flashtimer.start();
+
+
+ public static void main(String args[]) {
+
+
+        LocalDate today = LocalDate.now();
+if (today.getMonthValue()!= 1){
+System.out.print("Registion is not open this month.The window will close.");
+return;}
